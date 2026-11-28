@@ -1,6 +1,6 @@
 ---
 title: Sumple.md
-published: 2026-08-31
+published: 2026-11-26
 description: 'テスト記事の概要です'
 draft: false 
 ---
