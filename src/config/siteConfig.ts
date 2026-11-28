@@ -162,7 +162,7 @@ export const siteConfig: SiteConfig = {
 
 		homeText: {
 			enable: true,
-			title: "ブログとか書くヤツ.日誌",
+			title: "ブログとか書くヤツ",
 			switchable: true,
 
 			subtitle: [
