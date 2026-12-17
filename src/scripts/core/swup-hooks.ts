@@ -480,9 +480,10 @@ export class SwupHooksManager {
 			}
 
 			bannerWrapper?.classList.remove("mobile-hide-banner");
+			const bannerTop = isHomePage ? BANNER_HEIGHT : 18;
 			mainContentWrapper.style.setProperty(
 				"top",
-				`${BANNER_HEIGHT}vh`,
+				`${bannerTop}vh`,
 				"important",
 			);
 			return;

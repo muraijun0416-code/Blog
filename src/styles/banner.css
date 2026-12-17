@@ -985,3 +985,24 @@ html.is-page-transitioning .banner-page-overlay {
 #banner-page-overlay {
   display: none !important;
 }
+/* ====================================================
+   PCで記事ページを開いたときだけバナーを狭く（スリムに）する
+   ==================================================== */
+@media (width >= 1280px) {
+  /* バナー全体の高さを 22vh（画面の約22%）に縮める */
+  html[data-layout-variant="post"] body.enable-banner #banner-wrapper {
+    top: 0 !important;
+    height: 22vh !important;
+  }
+
+  /* 波（waves）もバナーに合わせて少し低くする */
+  html[data-layout-variant="post"] body.enable-banner #header-waves {
+    height: 6vh !important;
+    min-height: 40px !important;
+  }
+
+  /* 記事カードの開始位置を上に引き上げる（バナーより少し上） */
+  html[data-layout-variant="post"] body.enable-banner .absolute.w-full.z-30 {
+    top: 18vh !important;
+  }
+}
